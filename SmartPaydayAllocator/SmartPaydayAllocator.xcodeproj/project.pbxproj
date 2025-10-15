@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 56;
+objects = {
+
+/* Begin PBXBuildFile section */
+2B5F53002D3AFA8200A6E9A1 /* SmartPaydayAllocatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52012D3AFA8200A6E9A1 /* SmartPaydayAllocatorApp.swift */; };
+2B5F53012D3AFA8200A6E9A1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52022D3AFA8200A6E9A1 /* HomeView.swift */; };
+2B5F53022D3AFA8200A6E9A1 /* BillFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52032D3AFA8200A6E9A1 /* BillFormView.swift */; };
+2B5F53032D3AFA8200A6E9A1 /* BillsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52042D3AFA8200A6E9A1 /* BillsListView.swift */; };
+2B5F53042D3AFA8200A6E9A1 /* Bill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52052D3AFA8200A6E9A1 /* Bill.swift */; };
+2B5F53052D3AFA8200A6E9A1 /* Paycheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52062D3AFA8200A6E9A1 /* Paycheck.swift */; };
+2B5F53062D3AFA8200A6E9A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B5F52072D3AFA8200A6E9A1 /* Assets.xcassets */; };
+2B5F53072D3AFA8200A6E9A1 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B5F52082D3AFA8200A6E9A1 /* Preview Assets.xcassets */; };
+2B5F53082D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5F52092D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+2B5F53102D3AFA8200A6E9A1 /* PBXContainerItemProxy */ = {
+isa = PBXContainerItemProxy;
+containerPortal = 2B5F51002D3AFA8200A6E9A1 /* Project object */;
+proxyType = 1;
+remoteGlobalIDString = 2B5F510A2D3AFA8200A6E9A1;
+remoteInfo = SmartPaydayAllocator;
+};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+2B5F52012D3AFA8200A6E9A1 /* SmartPaydayAllocatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartPaydayAllocatorApp.swift; sourceTree = "<group>"; };
+2B5F52022D3AFA8200A6E9A1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+2B5F52032D3AFA8200A6E9A1 /* BillFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillFormView.swift; sourceTree = "<group>"; };
+2B5F52042D3AFA8200A6E9A1 /* BillsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillsListView.swift; sourceTree = "<group>"; };
+2B5F52052D3AFA8200A6E9A1 /* Bill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bill.swift; sourceTree = "<group>"; };
+2B5F52062D3AFA8200A6E9A1 /* Paycheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Paycheck.swift; sourceTree = "<group>"; };
+2B5F52072D3AFA8200A6E9A1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+2B5F52082D3AFA8200A6E9A1 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+2B5F52092D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartPaydayAllocatorTests.swift; sourceTree = "<group>"; };
+2B5F52102D3AFA8200A6E9A1 /* SmartPaydayAllocator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartPaydayAllocator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+2B5F52112D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmartPaydayAllocatorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+2B5F510B2D3AFA8200A6E9A1 /* Frameworks */ = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = (
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+2B5F51142D3AFA8200A6E9A1 /* Frameworks */ = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = (
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+2B5F51012D3AFA8200A6E9A1 = {
+isa = PBXGroup;
+children = (
+2B5F52002D3AFA8200A6E9A1 /* Products */,
+2B5F51E02D3AFA8200A6E9A1 /* SmartPaydayAllocator */,
+2B5F51F02D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests */,
+);
+sourceTree = "<group>";
+};
+2B5F51E02D3AFA8200A6E9A1 /* SmartPaydayAllocator */ = {
+isa = PBXGroup;
+children = (
+2B5F52012D3AFA8200A6E9A1 /* SmartPaydayAllocatorApp.swift */,
+2B5F51E12D3AFA8200A6E9A1 /* Models */,
+2B5F51E22D3AFA8200A6E9A1 /* Views */,
+2B5F51E32D3AFA8200A6E9A1 /* Resources */,
+2B5F51E42D3AFA8200A6E9A1 /* Preview Content */,
+);
+path = SmartPaydayAllocator;
+sourceTree = "<group>";
+};
+2B5F51E12D3AFA8200A6E9A1 /* Models */ = {
+isa = PBXGroup;
+children = (
+2B5F52052D3AFA8200A6E9A1 /* Bill.swift */,
+2B5F52062D3AFA8200A6E9A1 /* Paycheck.swift */,
+);
+path = Models;
+sourceTree = "<group>";
+};
+2B5F51E22D3AFA8200A6E9A1 /* Views */ = {
+isa = PBXGroup;
+children = (
+2B5F52022D3AFA8200A6E9A1 /* HomeView.swift */,
+2B5F52032D3AFA8200A6E9A1 /* BillFormView.swift */,
+2B5F52042D3AFA8200A6E9A1 /* BillsListView.swift */,
+);
+path = Views;
+sourceTree = "<group>";
+};
+2B5F51E32D3AFA8200A6E9A1 /* Resources */ = {
+isa = PBXGroup;
+children = (
+2B5F52072D3AFA8200A6E9A1 /* Assets.xcassets */,
+);
+path = Resources;
+sourceTree = "<group>";
+};
+2B5F51E42D3AFA8200A6E9A1 /* Preview Content */ = {
+isa = PBXGroup;
+children = (
+2B5F52082D3AFA8200A6E9A1 /* Preview Assets.xcassets */,
+);
+path = "Preview Content";
+sourceTree = "<group>";
+};
+2B5F51F02D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests */ = {
+isa = PBXGroup;
+children = (
+2B5F52092D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.swift */,
+);
+path = SmartPaydayAllocatorTests;
+sourceTree = "<group>";
+};
+2B5F52002D3AFA8200A6E9A1 /* Products */ = {
+isa = PBXGroup;
+children = (
+2B5F52102D3AFA8200A6E9A1 /* SmartPaydayAllocator.app */,
+2B5F52112D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.xctest */,
+);
+name = Products;
+sourceTree = "<group>";
+};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+2B5F510A2D3AFA8200A6E9A1 /* SmartPaydayAllocator */ = {
+isa = PBXNativeTarget;
+buildConfigurationList = 2B5F53112D3AFA8200A6E9A1 /* Build configuration list for PBXNativeTarget "SmartPaydayAllocator" */;
+buildPhases = (
+2B5F51082D3AFA8200A6E9A1 /* Sources */,
+2B5F510B2D3AFA8200A6E9A1 /* Frameworks */,
+2B5F510C2D3AFA8200A6E9A1 /* Resources */,
+);
+buildRules = (
+);
+dependencies = (
+);
+name = SmartPaydayAllocator;
+productName = SmartPaydayAllocator;
+productReference = 2B5F52102D3AFA8200A6E9A1 /* SmartPaydayAllocator.app */;
+productType = "com.apple.product-type.application";
+};
+2B5F51132D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests */ = {
+isa = PBXNativeTarget;
+buildConfigurationList = 2B5F53142D3AFA8200A6E9A1 /* Build configuration list for PBXNativeTarget "SmartPaydayAllocatorTests" */;
+buildPhases = (
+2B5F51112D3AFA8200A6E9A1 /* Sources */,
+2B5F51142D3AFA8200A6E9A1 /* Frameworks */,
+2B5F51152D3AFA8200A6E9A1 /* Resources */,
+);
+buildRules = (
+);
+dependencies = (
+2B5F53122D3AFA8200A6E9A1 /* PBXTargetDependency */,
+);
+name = SmartPaydayAllocatorTests;
+productName = SmartPaydayAllocatorTests;
+productReference = 2B5F52112D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.xctest */;
+productType = "com.apple.product-type.bundle.unit-test";
+};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+2B5F51002D3AFA8200A6E9A1 /* Project object */ = {
+isa = PBXProject;
+attributes = {
+BuildIndependentTargetsInParallel = YES;
+LastSwiftUpdateCheck = 1510;
+LastUpgradeCheck = 1510;
+TargetAttributes = {
+2B5F510A2D3AFA8200A6E9A1 = {
+CreatedOnToolsVersion = 15.1;
+};
+2B5F51132D3AFA8200A6E9A1 = {
+CreatedOnToolsVersion = 15.1;
+TestTargetID = 2B5F510A2D3AFA8200A6E9A1;
+};
+};
+};
+buildConfigurationList = 2B5F51032D3AFA8200A6E9A1 /* Build configuration list for PBXProject "SmartPaydayAllocator" */;
+compatibilityVersion = "Xcode 15.0";
+developmentRegion = en;
+hasScannedForEncodings = 0;
+knownRegions = (
+en,
+Base,
+);
+mainGroup = 2B5F51012D3AFA8200A6E9A1;
+productRefGroup = 2B5F52002D3AFA8200A6E9A1 /* Products */;
+projectDirPath = "";
+projectRoot = "";
+targets = (
+2B5F510A2D3AFA8200A6E9A1 /* SmartPaydayAllocator */,
+2B5F51132D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests */,
+);
+};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+2B5F510C2D3AFA8200A6E9A1 /* Resources */ = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+2B5F53072D3AFA8200A6E9A1 /* Preview Assets.xcassets in Resources */,
+2B5F53062D3AFA8200A6E9A1 /* Assets.xcassets in Resources */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+2B5F51152D3AFA8200A6E9A1 /* Resources */ = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+2B5F51082D3AFA8200A6E9A1 /* Sources */ = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+2B5F53052D3AFA8200A6E9A1 /* Paycheck.swift in Sources */,
+2B5F53042D3AFA8200A6E9A1 /* Bill.swift in Sources */,
+2B5F53012D3AFA8200A6E9A1 /* HomeView.swift in Sources */,
+2B5F53032D3AFA8200A6E9A1 /* BillsListView.swift in Sources */,
+2B5F53022D3AFA8200A6E9A1 /* BillFormView.swift in Sources */,
+2B5F53002D3AFA8200A6E9A1 /* SmartPaydayAllocatorApp.swift in Sources */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+2B5F51112D3AFA8200A6E9A1 /* Sources */ = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+2B5F53082D3AFA8200A6E9A1 /* SmartPaydayAllocatorTests.swift in Sources */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+2B5F53122D3AFA8200A6E9A1 /* PBXTargetDependency */ = {
+isa = PBXTargetDependency;
+target = 2B5F510A2D3AFA8200A6E9A1 /* SmartPaydayAllocator */;
+targetProxy = 2B5F53102D3AFA8200A6E9A1 /* PBXContainerItemProxy */;
+};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+2B5F53092D3AFA8200A6E9A1 /* Debug */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+CLANG_ANALYZER_NONNULL = YES;
+CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+CLANG_ENABLE_OBJC_WEAK = YES;
+CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+CLANG_WARN_BOOL_CONVERSION = YES;
+CLANG_WARN_COMMA = YES;
+CLANG_WARN_CONSTANT_CONVERSION = YES;
+CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+CLANG_WARN_EMPTY_BODY = YES;
+CLANG_WARN_ENUM_CONVERSION = YES;
+CLANG_WARN_INFINITE_RECURSION = YES;
+CLANG_WARN_INT_CONVERSION = YES;
+CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+CLANG_WARN_STRICT_PROTOTYPES = YES;
+CLANG_WARN_SUSPICIOUS_MOVE = YES;
+CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+CODE_SIGN_STYLE = Automatic;
+COPY_PHASE_STRIP = NO;
+DEBUG_INFORMATION_FORMAT = dwarf;
+ENABLE_NS_ASSERTIONS = YES;
+ENABLE_STRICT_OBJC_MSGSEND = YES;
+ENABLE_TESTABILITY = YES;
+GCC_C_LANGUAGE_STANDARD = gnu17;
+GCC_DYNAMIC_NO_PIC = NO;
+GCC_NO_COMMON_BLOCKS = YES;
+GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+GCC_WARN_UNDECLARED_SELECTOR = YES;
+GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+GCC_WARN_UNUSED_FUNCTION = YES;
+GCC_WARN_UNUSED_VARIABLE = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+MTL_FAST_MATH = YES;
+ONLY_ACTIVE_ARCH = YES;
+SDKROOT = iphoneos;
+};
+name = Debug;
+};
+2B5F530A2D3AFA8200A6E9A1 /* Release */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+CLANG_ANALYZER_NONNULL = YES;
+CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+CLANG_ENABLE_OBJC_WEAK = YES;
+CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+CLANG_WARN_BOOL_CONVERSION = YES;
+CLANG_WARN_COMMA = YES;
+CLANG_WARN_CONSTANT_CONVERSION = YES;
+CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+CLANG_WARN_EMPTY_BODY = YES;
+CLANG_WARN_ENUM_CONVERSION = YES;
+CLANG_WARN_INFINITE_RECURSION = YES;
+CLANG_WARN_INT_CONVERSION = YES;
+CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+CLANG_WARN_STRICT_PROTOTYPES = YES;
+CLANG_WARN_SUSPICIOUS_MOVE = YES;
+CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+CODE_SIGN_STYLE = Automatic;
+COPY_PHASE_STRIP = NO;
+DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+ENABLE_NS_ASSERTIONS = NO;
+ENABLE_STRICT_OBJC_MSGSEND = YES;
+GCC_C_LANGUAGE_STANDARD = gnu17;
+GCC_NO_COMMON_BLOCKS = YES;
+GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+GCC_WARN_UNDECLARED_SELECTOR = YES;
+GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+GCC_WARN_UNUSED_FUNCTION = YES;
+GCC_WARN_UNUSED_VARIABLE = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+MTL_ENABLE_DEBUG_INFO = NO;
+MTL_FAST_MATH = YES;
+SDKROOT = iphoneos;
+VALIDATE_PRODUCT = YES;
+};
+name = Release;
+};
+2B5F530B2D3AFA8200A6E9A1 /* Debug */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = YES;
+INFOPLIST_KEY_CFBundleDisplayName = "Smart Payday Allocator";
+INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartPaydayAllocator;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Debug;
+};
+2B5F530C2D3AFA8200A6E9A1 /* Release */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = YES;
+INFOPLIST_KEY_CFBundleDisplayName = "Smart Payday Allocator";
+INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartPaydayAllocator;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Release;
+};
+2B5F530D2D3AFA8200A6E9A1 /* Debug */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = YES;
+INFOPLIST_KEY_CFBundleDisplayName = "Smart Payday Allocator";
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartPaydayAllocatorTests;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = NO;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Debug;
+};
+2B5F530E2D3AFA8200A6E9A1 /* Release */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_TEAM = "";
+GENERATE_INFOPLIST_FILE = YES;
+INFOPLIST_KEY_CFBundleDisplayName = "Smart Payday Allocator";
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.SmartPaydayAllocatorTests;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = NO;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Release;
+};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+2B5F51032D3AFA8200A6E9A1 /* Build configuration list for PBXProject "SmartPaydayAllocator" */ = {
+isa = XCConfigurationList;
+buildConfigurations = (
+2B5F53092D3AFA8200A6E9A1 /* Debug */,
+2B5F530A2D3AFA8200A6E9A1 /* Release */,
+);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+2B5F53112D3AFA8200A6E9A1 /* Build configuration list for PBXNativeTarget "SmartPaydayAllocator" */ = {
+isa = XCConfigurationList;
+buildConfigurations = (
+2B5F530B2D3AFA8200A6E9A1 /* Debug */,
+2B5F530C2D3AFA8200A6E9A1 /* Release */,
+);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+2B5F53142D3AFA8200A6E9A1 /* Build configuration list for PBXNativeTarget "SmartPaydayAllocatorTests" */ = {
+isa = XCConfigurationList;
+buildConfigurations = (
+2B5F530D2D3AFA8200A6E9A1 /* Debug */,
+2B5F530E2D3AFA8200A6E9A1 /* Release */,
+);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+/* End XCConfigurationList section */
+};
+rootObject = 2B5F51002D3AFA8200A6E9A1 /* Project object */;
+}
