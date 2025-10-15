@@ -1,0 +1,30 @@
+# Xcode user data
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+xcuserdata/
+
+# Derived data and build
+DerivedData/
+build/
+Build/
+
+# Swift Package Manager
+.swiftpm/
+.packages/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Misc
+.DS_Store
+*.swp
